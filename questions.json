@@ -1,0 +1,216 @@
+{
+  "heading": "G4_Addition Without Carryover",
+  "topics": [
+    {
+        "heading": "Addition Without Carryover",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Mira arranged 132 chairs near the stage and 33 chairs near the entrance. Add the following numbers using vertical addition."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["1", "3", "2"],
+    "bottom": [null, "3", "3"],
+    "result": ["_","_","_"]
+  },
+  "input": ["","",""],
+  "answer": ["1","6","5"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Mira packed 567 gift bags and later packed 121 more. Add the following numbers using vertical addition."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["5", "6", "7"],
+    "bottom": ["1", "2", "1"],
+    "result": ["_","_","_"]
+  },
+  "input": ["","",""],
+  "answer": ["6","8","8"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Mira prepared 623 snacks and added 116 fruit packs. Add the following numbers using vertical addition."
+    ],
+    "type": "addition",
+    "layout": {
+    "carry": ["H","T","O"],
+    "top": ["6", "2", "3"],
+    "bottom": ["1", "1", "6"],
+    "result": ["_","_","_"]
+  },
+  "input": ["","",""],
+  "answer": ["7","3","9"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Mira added 6,133 decorations and 12 banners. She says the total is 6,145. Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes, she is correct" },
+      { "text": "No, she is incorrect" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/1.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Mira added 7,820 balloons and 165 balloons. She says the total is 7,995. Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes, she is correct" },
+      { "text": "No, she is incorrect" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Mira added 8,324 tickets and 1,235 tickets. She says the total is 9,559. Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes, she is correct" },
+      { "text": "No, she is incorrect" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Mira checks the total number of lights arranged. What is the value of P?"
+    ],
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Mira adds the number of posters arranged. What is the missing number?"
+    ],
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Mira adds the following numbers while checking entry passes. Find the value of P and Q in the above vertical addition problem.."
+    ],
+    "options": [
+      { "text": "2 and 2" },
+      { "text": "1 and 1" },
+      { "text": "1 and 2" },
+      { "text": "2 and 1" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Mira added 34,253 and 345. Ben says the answer is 34,598. Noah says the answer is 34,498. Who is right?"
+    ],
+    "options": [
+      { "text": "Ben is right" },
+      { "text": "Noah is right" },
+      { "text": "Both are right" },
+      { "text": "Neither is right" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "While arranging prize bags, Catherine claims the value of P and Q are 3 and 4, whereas Henry claims the value is 3 and 5. Who is right?"
+    ],
+    "options": [
+      { "text": "Catherine" },
+      { "text": "Henry" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Ginny claims the value of P and Q are 5 and 2, whereas Liam claims the value is 2 and 6. Who is right?"
+    ],
+    "options": [
+      { "text": "Ginny" },
+      { "text": "Liam" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "While counting snack packets for guests, Mira adds 86,316 packets prepared earlier and 2,451 packets prepared later.<br>She says the total number of snack packets is 88,767. Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Mira is checking the count of decorative lights using vertical addition.<br>Mira says the value of P is 6. Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "For the celebration, Mira packed 28,324 paper cups and later added 11,235 more cups.<br> What is the right solution?"
+    ],
+    "options": [
+      { "text": "39559" },
+      { "text": "39555" },
+      { "text": "39599" },
+      { "text": "49559" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/12.png"
+  }
+]
+
+
+
+      }
+  ]
+}
